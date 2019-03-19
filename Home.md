@@ -1,1 +1,3 @@
-Welcome to the Maskash wiki!
+这里是 Maskash 项目的 Wiki 主页
+Maskash 是西安西电链融科技有限公司的区块链底层项目
+使用零知识证明技术支持完全的匿名交易
